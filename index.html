@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🥭 Mango Magic India — King of Fruits, King of Seasons</title>
+  <meta name="description" content="Explore India's mango heritage — varieties, hidden facts, state-wise treasures, and world-famous mangoes. An educational journey through the King of Fruits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold:      #F5A623;
+      --amber:     #E8881A;
+      --deep:      #1A0A00;
+      --bark:      #3D1C02;
+      --leaf:      #2D5016;
+      --leaflight: #4A7A28;
+      --cream:     #FFF8EE;
+      --parchment: #FEF0D0;
+      --blush:     #FF6B35;
+      --saffron:   #FF9500;
+      --text:      #1A0A00;
+      --textmid:   #5C3A1E;
+      --textsoft:  #8B6240;
+      --white:     #FFFFFF;
+      --shadow:    rgba(26,10,0,0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 32px;
+      background: rgba(255,248,238,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(245,166,35,0.2);
+      transition: box-shadow 0.3s;
+    }
+    header.scrolled { box-shadow: 0 2px 20px var(--shadow); }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--amber);
+      letter-spacing: -0.5px;
+    }
+    .logo span { color: var(--leaf); }
+    nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    nav a {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--textmid);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 20px;
+      transition: background 0.2s, color 0.2s;
+    }
+    nav a:hover { background: var(--gold); color: var(--deep); }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 24px 60px;
+      background: linear-gradient(160deg, #FFF0CC 0%, #FFE0A0 40%, #FFDBB8 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .mango-bg {
+      position: absolute;
+      font-size: 12rem;
+      opacity: 0.06;
+      pointer-events: none;
+      animation: floatBg 8s ease-in-out infinite;
+      user-select: none;
+    }
+    .mango-bg:nth-child(1) { top: -2rem; left: -3rem; animation-delay: 0s; }
+    .mango-bg:nth-child(2) { top: 10%; right: -4rem; font-size: 9rem; animation-delay: 2s; }
+    .mango-bg:nth-child(3) { bottom: 5%; left: 10%; font-size: 15rem; animation-delay: 4s; }
+    @keyframes floatBg {
+      0%, 100% { transform: translateY(0) rotate(-5deg); }
+      50%       { transform: translateY(-20px) rotate(5deg); }
+    }
+    .hero-eyebrow {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 20px;
+      background: rgba(245,166,35,0.12);
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid rgba(245,166,35,0.3);
+      display: inline-block;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 8vw, 6rem);
+      font-weight: 900;
+      line-height: 1.05;
+      color: var(--bark);
+      margin-bottom: 8px;
+    }
+    h1 em {
+      color: var(--amber);
+      font-style: italic;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: var(--textmid);
+      max-width: 600px;
+      margin: 20px auto 40px;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+    .stat-pill {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 14px 24px;
+      box-shadow: 0 4px 16px var(--shadow);
+      text-align: center;
+    }
+    .stat-pill .num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--amber);
+      display: block;
+    }
+    .stat-pill .lbl {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--textsoft);
+    }
+    .scroll-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--amber);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 14px 28px;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 6px 20px rgba(232,136,26,0.4);
+    }
+    .scroll-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(232,136,26,0.5); }
+
+    /* ── SECTION COMMON ── */
+    section { padding: 80px 24px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--leaflight);
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 900;
+      color: var(--bark);
+      margin-bottom: 16px;
+      line-height: 1.15;
+    }
+    .section-desc {
+      font-size: 1rem;
+      color: var(--textmid);
+      max-width: 620px;
+      line-height: 1.75;
+      margin-bottom: 48px;
+    }
+
+    /* ── QUICK FACTS TICKER ── */
+    #ticker-wrap {
+      background: var(--amber);
+      padding: 14px 0;
+      overflow: hidden;
+    }
+    .ticker-track {
+      display: flex;
+      white-space: nowrap;
+      animation: ticker 40s linear infinite;
+    }
+    .ticker-item {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--white);
+      padding: 0 40px;
+      flex-shrink: 0;
+    }
+    .ticker-item::before { content: "🥭 "; }
+    @keyframes ticker {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ── HIDDEN FACTS ── */
+    #facts { background: var(--deep); }
+    #facts .section-label { color: var(--gold); }
+    #facts .section-title { color: var(--parchment); }
+    #facts .section-desc { color: rgba(255,248,238,0.65); }
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .fact-card {
+      background: rgba(255,248,238,0.05);
+      border: 1px solid rgba(245,166,35,0.15);
+      border-radius: 16px;
+      padding: 28px;
+      transition: border-color 0.3s, transform 0.3s;
+      cursor: default;
+    }
+    .fact-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+    .fact-icon {
+      font-size: 2.2rem;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .fact-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .fact-body {
+      font-size: 0.88rem;
+      color: rgba(255,248,238,0.75);
+      line-height: 1.7;
+    }
+
+    /* ── INDIA MAP SECTION ── */
+    #india { background: var(--parchment); }
+
+    .india-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .region-btn {
+      background: var(--white);
+      border: 1.5px solid rgba(61,28,2,0.2);
+      color: var(--textmid);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 8px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .region-btn.active, .region-btn:hover {
+      background: var(--amber);
+      color: var(--white);
+      border-color: var(--amber);
+    }
+    .states-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .state-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 12px var(--shadow);
+      transition: box-shadow 0.3s, transform 0.3s;
+      border-left: 4px solid var(--gold);
+    }
+    .state-card:hover { box-shadow: 0 8px 28px var(--shadow); transform: translateY(-3px); }
+    .state-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--bark);
+      margin-bottom: 4px;
+    }
+    .state-region {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--textsoft);
+      margin-bottom: 14px;
+      font-family: 'Space Mono', monospace;
+    }
+    .variety-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .vtag {
+      background: var(--parchment);
+      color: var(--bark);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(245,166,35,0.3);
+    }
+    .vtag.star {
+      background: var(--amber);
+      color: var(--white);
+      border-color: var(--amber);
+    }
+    .state-note {
+      font-size: 0.82rem;
+      color: var(--textmid);
+      line-height: 1.65;
+      font-style: italic;
+    }
+    .gi-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(45,80,22,0.1);
+      color: var(--leaflight);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(45,80,22,0.2);
+      margin-bottom: 10px;
+    }
+
+    /* ── SPOTLIGHT VARIETIES ── */
+    #spotlight { background: var(--cream); }
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+    }
+    .spotlight-card {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px var(--shadow);
+      transition: transform 0.3s, box-shadow 0.3s;
+      background: var(--white);
+    }
+    .spotlight-card:hover { transform: translateY(-5px); box-shadow: 0 12px 36px var(--shadow); }
+    .sc-header {
+      padding: 32px 28px 20px;
+      position: relative;
+    }
+    .sc-emoji { font-size: 3rem; display: block; margin-bottom: 10px; }
+    .sc-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--bark);
+      margin-bottom: 4px;
+    }
+    .sc-alias {
+      font-size: 0.78rem;
+      color: var(--textsoft);
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+    .sc-origin {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      color: var(--leaflight);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .sc-body { padding: 0 28px 28px; }
+    .sc-desc {
+      font-size: 0.88rem;
+      color: var(--textmid);
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+    .sc-meta { display: flex; flex-wrap: wrap; gap: 8px; }
+    .meta-chip {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+    .chip-season { background: rgba(45,80,22,0.1); color: var(--leaf); }
+    .chip-taste  { background: rgba(245,166,35,0.12); color: var(--amber); }
+    .chip-gi     { background: rgba(45,80,22,0.15); color: var(--leaflight); }
+
+    /* ── WORLD VARIETIES ── */
+    #world { background: linear-gradient(135deg, #1A0A00 0%, #2A1400 100%); }
+    #world .section-label { color: var(--gold); }
+    #world .section-title { color: var(--parchment); }
+    #world .section-desc { color: rgba(255,248,238,0.6); }
+    .world-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .world-card {
+      background: rgba(255,248,238,0.04);
+      border: 1px solid rgba(245,166,35,0.12);
+      border-radius: 16px;
+      padding: 24px;
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .world-card:hover {
+      border-color: var(--gold);
+      background: rgba(245,166,35,0.06);
+    }
+    .wc-flag { font-size: 2rem; margin-bottom: 10px; display: block; }
+    .wc-country {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+    .wc-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--parchment);
+      margin-bottom: 10px;
+    }
+    .wc-desc { font-size: 0.83rem; color: rgba(255,248,238,0.65); line-height: 1.7; }
+
+    /* ── SEASON CALENDAR ── */
+    #season { background: var(--parchment); }
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 6px;
+      margin-bottom: 28px;
+    }
+    .month-cell {
+      text-align: center;
+      border-radius: 8px;
+      padding: 8px 4px;
+      font-size: 0.7rem;
+      font-weight: 600;
+    }
+    .month-label {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.6rem;
+      letter-spacing: 0.05em;
+      display: block;
+      margin-bottom: 6px;
+      color: var(--textsoft);
+    }
+    .month-peak  { background: var(--amber); color: var(--white); }
+    .month-good  { background: rgba(245,166,35,0.3); color: var(--bark); }
+    .month-low   { background: rgba(245,166,35,0.08); color: var(--textsoft); }
+    .month-off   { background: transparent; color: rgba(92,58,30,0.3); }
+    .calendar-legend { display: flex; gap: 20px; flex-wrap: wrap; }
+    .leg-item { display: flex; align-items: center; gap: 8px; font-size: 0.78rem; color: var(--textmid); }
+    .leg-dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+    .season-varieties {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .sv-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: 0 2px 10px var(--shadow);
+    }
+    .sv-month {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 6px;
+    }
+    .sv-names {
+      font-size: 0.85rem;
+      color: var(--textmid);
+      line-height: 1.6;
+    }
+
+    /* ── NUTRITION ── */
+    #nutrition { background: var(--deep); }
+    #nutrition .section-label { color: var(--gold); }
+    #nutrition .section-title { color: var(--parchment); }
+    #nutrition .section-desc { color: rgba(255,248,238,0.6); }
+    .nutrition-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .nut-panel {
+      background: rgba(255,248,238,0.04);
+      border: 1px solid rgba(245,166,35,0.15);
+      border-radius: 20px;
+      padding: 32px;
+    }
+    .nut-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .nut-bar-row {
+      margin-bottom: 16px;
+    }
+    .nut-bar-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: rgba(255,248,238,0.8);
+      margin-bottom: 5px;
+    }
+    .nut-bar-track {
+      height: 8px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .nut-bar-fill {
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, var(--amber), var(--gold));
+      transition: width 1s ease;
+    }
+    .benefit-list { list-style: none; }
+    .benefit-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(245,166,35,0.08);
+      font-size: 0.85rem;
+      color: rgba(255,248,238,0.78);
+      line-height: 1.6;
+    }
+    .benefit-list li::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 0.7rem;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* ── CULTURE ── */
+    #culture { background: var(--cream); }
+    .culture-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .culture-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 2px 14px var(--shadow);
+      border-top: 3px solid var(--gold);
+    }
+    .cc-icon { font-size: 2rem; margin-bottom: 14px; }
+    .cc-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--bark);
+      margin-bottom: 8px;
+    }
+    .cc-body { font-size: 0.85rem; color: var(--textmid); line-height: 1.75; }
+
+    /* ── SOURCES ── */
+    #sources { background: var(--bark); padding: 60px 24px; }
+    .sources-inner { max-width: 900px; margin: 0 auto; }
+    .sources-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--parchment);
+      margin-bottom: 8px;
+    }
+    .sources-sub {
+      font-size: 0.82rem;
+      color: rgba(255,248,238,0.5);
+      margin-bottom: 28px;
+    }
+    .sources-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 10px;
+    }
+    .source-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+    .source-item a {
+      font-size: 0.8rem;
+      color: var(--gold);
+      text-decoration: none;
+    }
+    .source-item a:hover { text-decoration: underline; }
+    .source-item p { font-size: 0.7rem; color: rgba(255,248,238,0.4); margin-top: 2px; }
+
+    /* ── DISCLAIMER ── */
+    .disclaimer {
+      background: rgba(0,0,0,0.3);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 20px 24px;
+      text-align: center;
+      font-size: 0.74rem;
+      color: rgba(255,248,238,0.35);
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--deep);
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .footer-sub { font-size: 0.78rem; color: rgba(255,248,238,0.3); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      header { padding: 12px 16px; }
+      nav a { padding: 5px 9px; font-size: 0.7rem; }
+      .logo { font-size: 1.1rem; }
+      section { padding: 60px 16px; }
+      .nutrition-layout { grid-template-columns: 1fr; gap: 24px; }
+      .calendar-grid { grid-template-columns: repeat(6, 1fr); }
+      .hero-stats { gap: 16px; }
+    }
+    @media (max-width: 480px) {
+      nav { display: none; }
+      .calendar-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    /* ── ANIMATIONS ── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="site-header">
+  <div class="logo">Mango<span>Magic</span></div>
+  <nav>
+    <a href="#facts">Hidden Facts</a>
+    <a href="#india">India</a>
+    <a href="#spotlight">Varieties</a>
+    <a href="#world">World</a>
+    <a href="#season">Season</a>
+    <a href="#nutrition">Nutrition</a>
+    <a href="#culture">Culture</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="mango-bg" aria-hidden="true">🥭</div>
+  <div class="mango-bg" aria-hidden="true">🌿</div>
+  <div class="mango-bg" aria-hidden="true">🥭</div>
+  <h1>The <em>King</em> of<br>All Fruits</h1>
+  <p class="hero-sub">
+    From Bengal's Himsagar to Japan's golden Miyazaki — a deep dive into India's mango heritage, hidden facts, and the world's most beloved varieties.
+  </p>
+
+  <div class="hero-stats">
+    <div class="stat-pill">
+      <span class="num">1,500+</span>
+      <span class="lbl">Varieties Worldwide</span>
+    </div>
+    <div class="stat-pill">
+      <span class="num">~40%</span>
+      <span class="lbl">India's Global Share</span>
+    </div>
+    <div class="stat-pill">
+      <span class="num">4,000</span>
+      <span class="lbl">Years of Cultivation</span>
+    </div>
+    <div class="stat-pill">
+      <span class="num">100+</span>
+      <span class="lbl">GI-Protected Varieties</span>
+    </div>
+  </div>
+
+  <a href="#facts" class="scroll-cta">
+    Explore the World of Mangoes ↓
+  </a>
+</section>
+
+<!-- TICKER -->
+<div id="ticker-wrap" aria-label="Mango quick facts ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">India produces ~40% of the world's mangoes</span>
+    <span class="ticker-item">The word "Mango" comes from Tamil "Mankay" via Portuguese "Manga"</span>
+    <span class="ticker-item">A mango tree can live and fruit for 300+ years</span>
+    <span class="ticker-item">Carabao (Philippines) holds Guinness record for sweetest mango</span>
+    <span class="ticker-item">Mangoes are related to cashews and pistachios</span>
+    <span class="ticker-item">Japan's Miyazaki mango sells for ₹2.7 lakh per kg</span>
+    <span class="ticker-item">Alphonso is India's most exported variety — the "King of Mangoes"</span>
+    <span class="ticker-item">One cup of mango provides 67% of daily Vitamin C requirement</span>
+    <span class="ticker-item">The heaviest recorded mango weighed 3.435 kg — from the Philippines</span>
+    <span class="ticker-item">Uttar Pradesh is India's largest mango-producing state</span>
+    <!-- duplicate for seamless loop -->
+    <span class="ticker-item">India produces ~40% of the world's mangoes</span>
+    <span class="ticker-item">The word "Mango" comes from Tamil "Mankay" via Portuguese "Manga"</span>
+    <span class="ticker-item">A mango tree can live and fruit for 300+ years</span>
+    <span class="ticker-item">Carabao (Philippines) holds Guinness record for sweetest mango</span>
+    <span class="ticker-item">Mangoes are related to cashews and pistachios</span>
+    <span class="ticker-item">Japan's Miyazaki mango sells for ₹2.7 lakh per kg</span>
+    <span class="ticker-item">Alphonso is India's most exported variety — the "King of Mangoes"</span>
+    <span class="ticker-item">One cup of mango provides 67% of daily Vitamin C requirement</span>
+    <span class="ticker-item">The heaviest recorded mango weighed 3.435 kg — from the Philippines</span>
+    <span class="ticker-item">Uttar Pradesh is India's largest mango-producing state</span>
+  </div>
+</div>
+
+<!-- HIDDEN FACTS -->
+<section id="facts">
+  <div class="section-inner">
+    <div class="section-label">Did You Know?</div>
+    <h2 class="section-title">Hidden &amp; Surprising Facts</h2>
+    <p class="section-desc">Things even mango lovers rarely know — from ancient history to modern science.</p>
+
+    <div class="facts-grid">
+      <div class="fact-card fade-in">
+        <span class="fact-icon">📜</span>
+        <div class="fact-title">Origin of the Word "Mango"</div>
+        <p class="fact-body">The English word mango traces a fascinating journey — from the Tamil "Mankay" → the Keralan "Mangga" → Portuguese traders living in South India called it "Manga" → British colonists eventually said "Mango." A fruit that carries centuries of trade history in its very name.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🌳</span>
+        <div class="fact-title">Trees That Outlive Generations</div>
+        <p class="fact-body">A mango tree can live and bear fruit for over 300 years with proper care. A single large tree produces 200–300 kg of fruit per season — that's 400–600 individual mangoes from one tree, year after year after year.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🔬</span>
+        <div class="fact-title">Mangiferin — A Unique Compound</div>
+        <p class="fact-body">Mangoes contain mangiferin, a polyphenol found almost exclusively in the mango genus. Scientists are actively studying it for anti-diabetic, anti-inflammatory, and potential anti-cancer properties. Only mango gives you this compound from food.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🌸</span>
+        <div class="fact-title">10,000 Flowers, One Mango</div>
+        <p class="fact-body">A single mango flower cluster (panicle) can contain 500–10,000 tiny flowers — each just 5mm wide. Yet only 1–2% ever develop into fruit. Every mango you eat is a statistical miracle that survived extraordinary odds.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🥜</span>
+        <div class="fact-title">Secret Family: Cashew &amp; Pistachio</div>
+        <p class="fact-body">Mangoes, cashews, and pistachios are all family — members of the Anacardiaceae (cashew family). Poison ivy and sumac are distant cousins too. People with tree nut sensitivities should be aware of this botanical kinship.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">💎</span>
+        <div class="fact-title">The ₹2.7 Lakh Per Kilo Mango</div>
+        <p class="fact-body">Japan's Miyazaki mango — "Taiyō no Tamago" (Egg of the Sun) — is grown in temperature-controlled greenhouses, individually wrapped in nets on the tree, and harvested only when tree-ripened. A single fruit costs $50–100+. It's less a mango, more an objet d'art.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🎂</span>
+        <div class="fact-title">Alphonso's Portuguese Origin Story</div>
+        <p class="fact-body">The Alphonso was named after Afonso de Albuquerque, the Portuguese general who helped establish Portuguese colonies in India in the 16th century. Portuguese horticulturalists cultivated and named the variety after him — giving India's most beloved mango a colonial-era European godfather.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🩸</span>
+        <div class="fact-title">Green vs. Ripe: The Vitamin Flip</div>
+        <p class="fact-body">Green mangoes are actually higher in Vitamin C. But as mangoes ripen, Vitamin C reduces while Vitamin A dramatically increases. A ripe mango provides 18× more Vitamin A than an apple per 100g — the ripening is a nutritional transformation, not just a sweetening.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🏏</span>
+        <div class="fact-title">National Fruit of Three Nations</div>
+        <p class="fact-body">Mango is the national fruit of India, Pakistan, AND the Philippines — making it the only fruit shared as a national symbol by three countries simultaneously. India for cultural heritage, Pakistan for orchard pride, Philippines for the sweet Carabao legacy.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🦠</span>
+        <div class="fact-title">Ethylene: The Ripening Gas</div>
+        <p class="fact-body">Mangoes are climacteric fruits — they continue ripening after being picked by producing ethylene gas internally. This is why you can buy a hard mango and leave it on the counter to ripen perfectly. Placing it in a bag with a banana (which also produces ethylene) speeds this up dramatically.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🏆</span>
+        <div class="fact-title">The World's Heaviest Mango</div>
+        <p class="fact-body">The Guinness World Record for the heaviest mango belongs to a fruit grown in the Philippines in 2009, weighing 3.435 kg — heavier than most laptops. It measured 30.48 cm in length and over 49 cm in circumference. A single mango that could feed a family.</p>
+      </div>
+      <div class="fact-card fade-in">
+        <span class="fact-icon">🧪</span>
+        <div class="fact-title">Low Glycaemic Index — A Surprise</div>
+        <p class="fact-body">Despite their sweetness, mangoes have a glycaemic index of 51–56, placing them in the low-to-medium range. They're more blood-sugar-friendly than bananas, pineapple, or watermelon. The fibre and polyphenols slow sugar absorption significantly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDIA STATE-WISE -->
+<section id="india">
+  <div class="section-inner">
+    <div class="section-label">State-by-State</div>
+    <h2 class="section-title">India's Mango Map</h2>
+    <p class="section-desc">India grows over 1,000 varieties across 29+ mango-producing states. Each region has its own star variety — here's the definitive guide.</p>
+
+    <div class="india-filter">
+      <button class="region-btn active" data-filter="all">All Regions</button>
+      <button class="region-btn" data-filter="north">North India</button>
+      <button class="region-btn" data-filter="south">South India</button>
+      <button class="region-btn" data-filter="east">East India</button>
+      <button class="region-btn" data-filter="west">West India</button>
+      <button class="region-btn" data-filter="central">Central India</button>
+    </div>
+
+    <div class="states-grid" id="states-container"></div>
+  </div>
+</section>
+
+<!-- SPOTLIGHT VARIETIES -->
+<section id="spotlight">
+  <div class="section-inner">
+    <div class="section-label">Deep Dives</div>
+    <h2 class="section-title">India's Crown Jewels</h2>
+    <p class="section-desc">The varieties that define eras, win awards, and make headlines — explored in full detail.</p>
+    <div class="spotlight-grid" id="spotlight-container"></div>
+  </div>
+</section>
+
+<!-- WORLD VARIETIES -->
+<section id="world">
+  <div class="section-inner">
+    <div class="section-label">Global Passport</div>
+    <h2 class="section-title">Mangoes of the World</h2>
+    <p class="section-desc">Beyond India, every tropical region has developed its own iconic variety — each shaped by climate, culture, and centuries of cultivation.</p>
+    <div class="world-grid" id="world-container"></div>
+  </div>
+</section>
+
+<!-- SEASON CALENDAR -->
+<section id="season">
+  <div class="section-inner">
+    <div class="section-label">Timing Guide</div>
+    <h2 class="section-title">When to Eat What</h2>
+    <p class="section-desc">India's mango season runs March through August, with different stars shining each month. Here's your buying guide.</p>
+
+    <div class="calendar-grid">
+      <div class="month-cell month-off"><span class="month-label">JAN</span>—</div>
+      <div class="month-cell month-off"><span class="month-label">FEB</span>—</div>
+      <div class="month-cell month-low"><span class="month-label">MAR</span>Early</div>
+      <div class="month-cell month-good"><span class="month-label">APR</span>Good</div>
+      <div class="month-cell month-peak"><span class="month-label">MAY</span>PEAK</div>
+      <div class="month-cell month-peak"><span class="month-label">JUN</span>PEAK</div>
+      <div class="month-cell month-good"><span class="month-label">JUL</span>Good</div>
+      <div class="month-cell month-low"><span class="month-label">AUG</span>Late</div>
+      <div class="month-cell month-off"><span class="month-label">SEP</span>—</div>
+      <div class="month-cell month-off"><span class="month-label">OCT</span>—</div>
+      <div class="month-cell month-off"><span class="month-label">NOV</span>—</div>
+      <div class="month-cell month-off"><span class="month-label">DEC</span>—</div>
+    </div>
+
+    <div class="calendar-legend">
+      <div class="leg-item"><div class="leg-dot" style="background:var(--amber)"></div> Peak Season</div>
+      <div class="leg-item"><div class="leg-dot" style="background:rgba(245,166,35,0.3)"></div> Good Availability</div>
+      <div class="leg-item"><div class="leg-dot" style="background:rgba(245,166,35,0.08)"></div> Early/Late</div>
+      <div class="leg-item"><div class="leg-dot" style="background:rgba(92,58,30,0.1)"></div> Off Season</div>
+    </div>
+
+    <div class="season-varieties">
+      <div class="sv-card">
+        <div class="sv-month">March – April</div>
+        <div class="sv-names">Totapuri (AP/KA) · Banganapalli first arrivals · Kesar early batch · Badami</div>
+      </div>
+      <div class="sv-card">
+        <div class="sv-month">April – May</div>
+        <div class="sv-names">Alphonso (Hapus) peak · Kesar prime · Malgova · Chausa early · Sindoora</div>
+      </div>
+      <div class="sv-card">
+        <div class="sv-month">May – June</div>
+        <div class="sv-names">Himsagar (WB) · Langra · Dasheri · Jardalu (Bihar) · Kishan Bhog · Safeda</div>
+      </div>
+      <div class="sv-card">
+        <div class="sv-month">June – July</div>
+        <div class="sv-names">Chausa prime · Mallika · Amrapali · Neelum · Mankurad (Goa) · Fazli early</div>
+      </div>
+      <div class="sv-card">
+        <div class="sv-month">July – August</div>
+        <div class="sv-names">Fazli (WB) · Chausa late · Zardalu · Sundarja (MP) · Late Neelum</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUTRITION -->
+<section id="nutrition">
+  <div class="section-inner">
+    <div class="section-label">Science &amp; Health</div>
+    <h2 class="section-title">The Nutrition Profile</h2>
+    <p class="section-desc">Per 165g serving (one cup of diced mango) — based on USDA nutritional data.</p>
+
+    <div class="nutrition-layout">
+      <div class="nut-panel">
+        <div class="nut-title">Key Nutrients (% Daily Value)</div>
+        <div class="nut-bar-row">
+          <div class="nut-bar-label"><span>Vitamin C</span><span>67%</span></div>
+          <div class="nut-bar-track"><div class="nut-bar-fill" style="width:67%"></div></div>
+        </div>
+        <div class="nut-bar-row">
+          <div class="nut-bar-label"><span>Vitamin A</span><span>10%</span></div>
+          <div class="nut-bar-track"><div class="nut-bar-fill" style="width:10%"></div></div>
+        </div>
+        <div class="nut-bar-row">
+          <div class="nut-bar-label"><span>Folate (B9)</span><span>18%</span></div>
+          <div class="nut-bar-track"><div class="nut-bar-fill" style="width:18%"></div></div>
+        </div>
+        <div class="nut-bar-row">
+          <div class="nut-bar-label"><span>Vitamin B6</span><span>12%</span></div>
+          <div class="nut-bar-track"><div class="nut-bar-fill" style="width:12%"></div></div>
+        </div>
+        <div class="nut-bar-row">
+          <div class="nut-bar-label"><span>Dietary Fibre</span><span>11%</span></div>
+          <div class="nut-bar-track"><div class="nut-bar-fill" style="width:11%"></div></div>
+        </div>
+        <div class="nut-bar-row">
+          <div class="nut-bar-label"><span>Copper</span><span>20%</span></div>
+          <div class="nut-bar-track"><div class="nut-bar-fill" style="width:20%"></div></div>
+        </div>
+        <div style="margin-top:20px; font-size:0.78rem; color:rgba(255,248,238,0.4)">
+          Calories: 99 · Carbs: 25g · Sugar: 23g · Fat: 1g · Protein: 1.4g
+        </div>
+      </div>
+      <div class="nut-panel">
+        <div class="nut-title">Health Benefits</div>
+        <ul class="benefit-list">
+          <li>Rich in antioxidants (Vitamin C, polyphenols) that combat oxidative stress and support the immune system</li>
+          <li>Mangiferin — unique to mangoes — is studied for anti-diabetic and anti-cancer potential</li>
+          <li>High Vitamin A content supports eye health, skin cell regeneration, and immunity</li>
+          <li>Soluble fibre aids digestion and supports healthy gut bacteria (prebiotics)</li>
+          <li>Low glycaemic index (51–56) — friendlier to blood sugar than many other fruits</li>
+          <li>Folate is essential for DNA synthesis and particularly important during pregnancy</li>
+          <li>Potassium content supports healthy heart function and blood pressure regulation</li>
+          <li>Contains amylase enzymes that help break down complex carbohydrates — natural digestive aid</li>
+        </ul>
+        <p style="font-size:0.72rem;color:rgba(255,248,238,0.35);margin-top:16px">
+          Consume in moderation. People with diabetes should monitor intake. Source: USDA FoodData Central, Healthline.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE -->
+<section id="culture">
+  <div class="section-inner">
+    <div class="section-label">Heritage &amp; Traditions</div>
+    <h2 class="section-title">Mango in Culture</h2>
+    <p class="section-desc">The mango is not just a fruit — it is woven into India's art, religion, poetry, and everyday life for four thousand years.</p>
+
+    <div class="culture-grid">
+      <div class="culture-card fade-in">
+        <div class="cc-icon">🕌</div>
+        <div class="cc-title">Mughal Mango Obsession</div>
+        <p class="cc-body">Emperor Akbar planted 100,000 mango trees in Darbhanga, Bihar — now known as Lakhibagh. Babur reportedly wept missing mangoes when he was outside India. The Mughals established dedicated mango orchards (aambaaghs) across the subcontinent and held mango festivals called "Aam Mahotsav" for the court.</p>
+      </div>
+      <div class="culture-card fade-in">
+        <div class="cc-icon">🪔</div>
+        <div class="cc-title">Sacred Significance</div>
+        <p class="cc-body">Mango leaves are tied across doorways during Hindu festivals like Diwali, weddings, and Onam as a symbol of prosperity and divine blessing. The Vedas mention the mango tree as a wish-fulfilling tree (Kalpavriksha). Lord Ganesha is often depicted holding a mango — the perfect fruit symbolising attainment.</p>
+      </div>
+      <div class="culture-card fade-in">
+        <div class="cc-icon">🎨</div>
+        <div class="cc-title">The Paisley Pattern Origin</div>
+        <p class="cc-body">The iconic "paisley" motif found worldwide in textiles, wallpapers, and fashion is derived from the stylized shape of a mango. Known as "ambi" in India, this teardrop form appears in Mughal art, Kashmiri shawls, and Persian carpets. Every paisley pattern in the world carries a hidden mango in its soul.</p>
+      </div>
+      <div class="culture-card fade-in">
+        <div class="cc-icon">📖</div>
+        <div class="cc-title">Literature &amp; Poetry</div>
+        <p class="cc-body">Sanskrit poets like Kalidasa celebrated the mango blossom in Abhijnanashakuntalam. The sweet-smelling flowers (manjaree) marked spring and romance. Rabindranath Tagore wrote evocatively about mango orchards in Bengal. The poet Mirza Ghalib declared mangoes a defining pleasure of Delhi life.</p>
+      </div>
+      <div class="culture-card fade-in">
+        <div class="cc-icon">🎁</div>
+        <div class="cc-title">Mango as Gift &amp; Diplomacy</div>
+        <p class="cc-body">India has long gifted mangoes as diplomatic offerings — Prime Minister Nehru famously sent Alphonso mangoes to world leaders. West Bengal's tradition of "Jamai Shasthi" includes gifting mangoes to sons-in-law as a mark of hospitality. In Gujarat, a basket of Kesar mangoes remains the highest seasonal honour.</p>
+      </div>
+      <div class="culture-card fade-in">
+        <div class="cc-icon">🏭</div>
+        <div class="cc-title">Mango Beyond the Fresh Fruit</div>
+        <p class="cc-body">Amchur (dried mango powder) is a cornerstone of Indian cooking — adding tartness to dal, curries, and chaat. Aam papad (mango leather), aamras, achaar (pickle), shrikhand, and aam panna are culinary traditions centuries old. The mango seed kernel is even used in traditional Ayurvedic preparations for digestive health.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section id="sources" style="padding:60px 24px 0">
+  <div class="sources-inner">
+    <div class="sources-title">Sources &amp; References</div>
+    <p class="sources-sub">All information compiled from verified, authoritative sources. This page is for educational purposes only.</p>
+    <div class="sources-list">
+      <div class="source-item">
+        <a href="https://www.nutritionadvance.com/mango-nutrition-benefits/" target="_blank" rel="noopener">Nutrition Advance</a>
+        <p>Mango nutrition facts &amp; health benefits</p>
+      </div>
+      <div class="source-item">
+        <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA FoodData Central</a>
+        <p>Official nutritional composition database</p>
+      </div>
+      <div class="source-item">
+        <a href="https://kyari.co/blogs/news/best-40-famous-mango-varieties-in-india" target="_blank" rel="noopener">Kyari.co</a>
+        <p>40 famous mango varieties in India</p>
+      </div>
+      <div class="source-item">
+        <a href="https://krishijagran.com/agripedia/the-king-of-fruits-know-the-top-gi-tagged-indian-mango-varieties/" target="_blank" rel="noopener">Krishi Jagran</a>
+        <p>GI-tagged Indian mango varieties</p>
+      </div>
+      <div class="source-item">
+        <a href="https://mmafarms.com/blog/mango-fun-facts/" target="_blank" rel="noopener">MMA Farms</a>
+        <p>50 amazing mango facts</p>
+      </div>
+      <div class="source-item">
+        <a href="https://www.holidaylandmark.com/blog/mango-variety-of-india-state-wise/" target="_blank" rel="noopener">Holiday Landmark</a>
+        <p>State-wise mango varieties of India</p>
+      </div>
+      <div class="source-item">
+        <a href="https://vanamrit.in/types-of-mangoes-in-india-your-complete-state-by-state-guide/" target="_blank" rel="noopener">Vanamrit</a>
+        <p>Complete state-by-state mango guide</p>
+      </div>
+      <div class="source-item">
+        <a href="https://mangoesoftheworld.com/" target="_blank" rel="noopener">Mangoes of the World</a>
+        <p>Global mango variety atlas</p>
+      </div>
+      <div class="source-item">
+        <a href="https://www.healthline.com/nutrition/mango" target="_blank" rel="noopener">Healthline</a>
+        <p>10 health benefits of mango</p>
+      </div>
+      <div class="source-item">
+        <a href="https://ejadagraham.blog/2025/07/09/himsagar-mango-cultural-treasure-of-bengal/" target="_blank" rel="noopener">EJADA</a>
+        <p>Himsagar — cultural treasure of Bengal</p>
+      </div>
+      <div class="source-item">
+        <a href="https://www.outlooktraveller.com/experiences/food-and-drink/10-indian-mangoes-with-gi-tags" target="_blank" rel="noopener">Outlook Traveller</a>
+        <p>10 Indian mangoes with GI tags</p>
+      </div>
+      <div class="source-item">
+        <a href="https://www.fao.org/faostat/" target="_blank" rel="noopener">FAO FAOSTAT</a>
+        <p>Global mango production statistics</p>
+      </div>
+    </div>
+  </div>
+  <div class="disclaimer">
+    <strong>Educational Disclaimer:</strong> This website is created purely for educational and informational awareness purposes. All information presented here is compiled from publicly available, reputable sources. This is not medical, nutritional, or agricultural advice. No commercial intent. Content accuracy is intended at time of publication — for definitive guidance please refer to the official sources listed above.
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">🥭 Mango Magic India</div>
+  <div class="footer-sub">An awareness project · Educational purpose only · Made with love for the King of Fruits</div>
+</footer>
+
+<script>
+  // ── DATA ──
+
+  const stateData = [
+    { name:"Maharashtra", region:"west", star:"Alphonso (Hapus)", varieties:["Alphonso","Kesar","Pairi","Mankurad","Sindura"], note:"Home of the world-famous Alphonso — grown in Ratnagiri & Devgad. One of India's most GI-protected varieties.", gi:true },
+    { name:"Gujarat", region:"west", star:"Kesar (Gir Kesar)", varieties:["Kesar","Rajapuri","Totapuri","Jamadar"], note:"Gir Kesar is called the 'Queen of Mangoes' — grown in the foothills of Junagadh's Girnar hills. Deep saffron colour, rich aroma.", gi:true },
+    { name:"Uttar Pradesh", region:"north", star:"Dasheri / Langra", varieties:["Dasheri","Langra","Chausa","Safeda","Lucknow Safeda","Amrapali"], note:"Largest mango-producing state in India. Dasheri originates from a single tree in Dasheri village near Lucknow, 18th century.", gi:true },
+    { name:"West Bengal", region:"east", star:"Himsagar / Kishan Bhog", varieties:["Himsagar","Kishan Bhog","Fazli","Gulabkhas","Bombai","Zardalu"], note:"Himsagar — called the 'Champagne of Mangoes' in Bengal — is entirely fiberless and melts on the tongue. Available only May–June. Fazli can weigh over 1 kg each.", gi:true },
+    { name:"Bihar", region:"east", star:"Jardalu (Bhagalpuri)", varieties:["Jardalu","Zardalu","Gulabkhas","Bombai","Safeda"], note:"Jardalu (GI tag 2018) from Bhagalpur is cultivated organically with zero pesticides. First exported to the UK in 2021. Unique floral sweetness.", gi:true },
+    { name:"Andhra Pradesh", region:"south", star:"Banganapalli / Safeda", varieties:["Banganapalli","Totapuri","Suvarnarekha","Himayuddin","Neelum","Alampur Baneshan"], note:"Banganapalli (Safeda) is AP's golden variety — large, juicy, sweet with a slight tang. Holds a GI tag. State is among India's top producers.", gi:true },
+    { name:"Telangana", region:"south", star:"Banganapalli / Totapuri", varieties:["Banganapalli","Totapuri","Neelum","Rajapuri","Himayuddin"], note:"Major commercial hub. Districts like Khammam and Nagarkurnool lead production. Totapuri is widely used for juices and pulp industries." },
+    { name:"Tamil Nadu", region:"south", star:"Neelum / Bangalora", varieties:["Neelum","Bangalora","Malgova","Totapuri","Imam Pasand"], note:"Neelum is a late-season variety prized for its small seed and sweet flesh. Imam Pasand is a rare, prized variety found here and in AP." },
+    { name:"Karnataka", region:"south", star:"Alphonso / Badami", varieties:["Alphonso","Badami","Totapuri","Raspuri","Malgova","Appemidi"], note:"Badami is Karnataka's own 'Alphonso' — locals consider it equally fine. Raspuri has a heavenly aroma and fiber-free pulp. Appemidi (GI tagged) is used for traditional pickles.", gi:true },
+    { name:"Goa", region:"west", star:"Mankurad / Mancurad", varieties:["Mankurad","Mussarad","Xavier","Fernandina","Hilario"], note:"Goa's Mankurad (also called Mancurad) has a GI tag and is a fiercely local pride. Small, orange, intensely aromatic — available only briefly in June.", gi:true },
+    { name:"Odisha", region:"east", star:"Langra / Neelum", varieties:["Langra","Neelum","Dussehri","Alphonso","Baneshan"], note:"A mix of north and south varieties thrive here. Local varieties like Baneshan have a loyal regional following." },
+    { name:"Madhya Pradesh", region:"central", star:"Sundarja / Amrapali", varieties:["Sundarja","Amrapali","Jardalu","Dassehri","Totapuri"], note:"Sundarja has a GI tag and is uniquely low in sugar (under 5%) — making it one of the few mangoes considered safer for diabetics. Grows in Rewa district.", gi:true },
+    { name:"Himachal Pradesh", region:"north", star:"Chausa / Langra", varieties:["Chausa","Langra","Dussehri","Amrapali"], note:"Northern India's hill-grown mangoes ripen later but develop exceptional sweetness due to the cold nights and warm days." },
+    { name:"Rajasthan", region:"north", star:"Dussehri / Langra", varieties:["Dussehri","Langra","Safeda","Bombay Green"], note:"Southern Rajasthan (Dungarpur, Banswara) is surprisingly a mango-growing belt — the arid climate concentrates sweetness." },
+    { name:"Kerala", region:"south", star:"Neelum / Mundappa", varieties:["Neelum","Mundappa","Puthupparambanan","Imampasand","Priyur"], note:"Kerala's varieties are often consumed locally — raw mango curries and pickles (mango avial) are central to Onam feast traditions." },
+    { name:"Punjab & Haryana", region:"north", star:"Dussehri / Chausa", varieties:["Dussehri","Chausa","Langra","Safeda"], note:"Both states grow northern varieties. Punjab mangoes — especially from Kapurthala — have a short but intensely flavored season in July." },
+  ];
+
+  const spotlightData = [
+    {
+      emoji:"👑",
+      name:"Alphonso",
+      alias:"Hapus — The King",
+      origin:"Ratnagiri & Devgad, Maharashtra",
+      season:"Mid-April to June",
+      taste:"Creamy, saffron-rich, non-fibrous, intensely aromatic",
+      gi:true,
+      desc:"Named after Portuguese general Afonso de Albuquerque, the Alphonso is India's most exported variety and the world's benchmark for premium mangoes. Its saffron-hued flesh, buttery texture, and unforgettable fragrance have earned it GI protection from both the Konkan coast and Devgad. A single Ratnagiri Hapus can fetch ₹200+ per fruit at peak season."
+    },
+    {
+      emoji:"👸",
+      name:"Kesar (Gir Kesar)",
+      alias:"The Queen of Mangoes",
+      origin:"Girnar foothills, Saurashtra, Gujarat",
+      season:"May to July",
+      taste:"Deep orange, saffron-scented, smooth and honey-sweet",
+      gi:true,
+      desc:"The only mango to rival Alphonso for prestige in western India. Grown exclusively in the volcanic soil at the foothills of Junagadh's Girnar range, Kesar gets its saffron aroma from the region's specific mineral composition. Its GI tag covers the Gir-Somnath and Junagadh region. The largest mango fair in India — Saurashtra Kesar Mango Festival — celebrates this variety annually."
+    },
+    {
+      emoji:"💫",
+      name:"Himsagar",
+      alias:"Khirsapati — Bengal's Champagne",
+      origin:"Murshidabad & Malda, West Bengal",
+      season:"Mid-May to late June only",
+      taste:"Entirely fiberless, golden flesh, ethereally sweet, melt-in-mouth",
+      gi:true,
+      desc:"Ask any Bengali which mango rules, and the answer is unanimous — Himsagar. Its cultivation roots go back to the Mughal era when Nawab Murshid Quli Khan established orchards in Murshidabad. Uniquely zero-fiber, the flesh melts without resistance. Its season is brutally short — 5–6 weeks — and it is rarely exported, making it one of India's best-kept secrets. During Jamai Shasthi, Himsagar is the centerpiece gift to sons-in-law across Bengal."
+    },
+    {
+      emoji:"🌟",
+      name:"Dasheri",
+      alias:"The Sweetness of Lucknow",
+      origin:"Dasheri village, Malihabad, Uttar Pradesh",
+      season:"June to July",
+      taste:"Honey-sweet, fiberless, long and slender, soft golden flesh",
+      gi:true,
+      desc:"Originating from a single mother tree in Dasheri village near Lucknow — still standing after 300+ years — Dasheri is one of India's oldest documented varieties. The Malihabad region of UP is the world's single largest mango orchard cluster. Dasheri's fiber-free flesh and honeyed sweetness made it the preferred mango of the Nawabs of Awadh. Its GI tag protects the Malihabad heritage."
+    },
+    {
+      emoji:"🟢",
+      name:"Langra",
+      alias:"The Green Deception",
+      origin:"Varanasi, Uttar Pradesh",
+      season:"June to July",
+      taste:"Tangy-sweet, rich, stays green even when fully ripe",
+      gi:false,
+      desc:"Langra's great deception is its green skin — even when perfectly ripe, it never yellows. Named 'Langra' (meaning lame) after a legless saint in Varanasi who first cultivated it, according to legend. It is cherished for its unique balance of tang and sweetness, unlike the pure sweetness of other varieties. Langra is the mango for those who find Alphonso too sweet — a sophisticated palette choice."
+    },
+    {
+      emoji:"🌸",
+      name:"Jardalu (Bhagalpuri)",
+      alias:"Bihar's Organic Pride",
+      origin:"Bhagalpur, Bihar",
+      season:"May to June",
+      taste:"Mildly sweet, distinctly floral, unique saffron-like aroma",
+      gi:true,
+      desc:"The Jardalu from Bhagalpur district is a GI-tagged marvel cultivated entirely through organic farming — zero pesticides, zero chemicals. In June 2021, it became the first mango variety from Bihar to be exported to the United Kingdom. The unique growing conditions of the Bhagalpur region, near the Ganga, impart a distinctly floral sweetness that sets it apart from all other Indian varieties."
+    },
+  ];
+
+  const worldData = [
+    { flag:"🇵🇭", country:"Philippines", name:"Carabao (Manila Mango)", desc:"Holds the Guinness World Record as the sweetest mango on Earth (1995). Named after the native water buffalo. Long, slim, golden, and central to Filipino dessert culture. Over 14 known strains." },
+    { flag:"🇯🇵", country:"Japan", name:"Miyazaki (Taiyō no Tamago)", desc:"'Egg of the Sun' — grown in temperature-controlled greenhouses in Miyazaki Prefecture. Each fruit individually netted on the tree. Sells for $50–100+ per mango. The world's most expensive mango." },
+    { flag:"🇲🇽", country:"Mexico", name:"Ataulfo (Honey/Champagne)", desc:"Mexico's most iconic export — compact, kidney-shaped, with virtually no seed. Butter-yellow flesh, zero fiber, rich and creamy. The mango that converted many Western consumers to mango lovers." },
+    { flag:"🇵🇰", country:"Pakistan", name:"Chaunsa / Sindhri", desc:"Pakistan's flagship varieties — Chaunsa and Sindhri — are intensely sweet, fragrant, and short-seasoned. Grown in Multan's extreme heat (45–50°C) which concentrates sugars to extraordinary levels (Brix 24–26°)." },
+    { flag:"🇹🇭", country:"Thailand", name:"Nam Dok Mai", desc:"Thailand's iconic dessert mango — slim, golden, completely fiber-free. Traditionally served sliced over sticky rice with coconut cream. Also widely cultivated in Australia, Malaysia, and South Florida." },
+    { flag:"🇧🇩", country:"Bangladesh", name:"Khirsapati / Fazli", desc:"Bangladesh shares Bengal's mango heritage deeply. Khirsapati (their name for Himsagar) and Fazli are prized here. Rajshahi and Chapai Nawabganj districts are Bangladesh's 'Mango Capitals.'" },
+    { flag:"🇺🇸", country:"United States (Florida)", name:"Tommy Atkins / Haden", desc:"Tommy Atkins — the most commercially grown mango in the Americas — was rejected multiple times for poor taste but triumphed commercially due to extraordinary shelf life and disease resistance. The Haden (1910) is the genetic parent of most modern commercial varieties." },
+    { flag:"🇧🇷", country:"Brazil", name:"Tommy Atkins / Palmer", desc:"Brazil is the largest mango exporter to Europe. Palmer — a Florida cultivar — thrives here with exceptional flavor in Brazil's tropical climate. Brazilian mangoes are now available in European supermarkets year-round." },
+    { flag:"🇦🇺", country:"Australia", name:"Kensington Pride (Bowen)", desc:"Australia's favourite — beloved for its tropical sweetness and distinctive fragrance. The Darwin-to-Queensland belt produces this variety that fills Australian summer markets from October to March." },
+    { flag:"🇱🇰", country:"Sri Lanka", name:"Willard / Karuthakolomban", desc:"Sri Lanka has dozens of unique local varieties. Karuthakolomban — a small, intensely aromatic mango — is a national favourite. The island's year-round warm climate allows two mango crops annually." },
+    { flag:"🇪🇬", country:"Egypt / Africa", name:"Hindi / Sedek / Alphonso", desc:"Egypt is Africa's largest mango producer. Hindi and Sedek are local favourites. Alphonso from India was introduced and now grows well along the Nile Delta. Kenya and Ivory Coast export significant volumes to Europe." },
+    { flag:"🇵🇪", country:"Peru", name:"Kent / Ataulfo", desc:"Peru exports massive volumes of mangoes to Europe and North America. The Kent variety — low fiber, rich and sweet — is Peru's premier export. Peru's counter-season production (Nov–Feb) fills winter gaps in global supply." },
+  ];
+
+  // ── RENDER STATE CARDS ──
+  function renderStates(filter) {
+    const container = document.getElementById('states-container');
+    const filtered = filter === 'all' ? stateData : stateData.filter(s => s.region === filter);
+    container.innerHTML = filtered.map(s => `
+      <div class="state-card fade-in">
+        ${s.gi ? '<span class="gi-badge">🏷️ GI Protected</span>' : ''}
+        <div class="state-name">${s.name}</div>
+        <div class="state-region">${s.region.charAt(0).toUpperCase() + s.region.slice(1)} India</div>
+        <div class="variety-tags">
+          <span class="vtag star">${s.star}</span>
+          ${s.varieties.filter(v => v !== s.star).slice(0,3).map(v => `<span class="vtag">${v}</span>`).join('')}
+        </div>
+        <p class="state-note">${s.note}</p>
+      </div>
+    `).join('');
+    observeFadeIns();
+  }
+
+  // ── REGION FILTER ──
+  document.querySelectorAll('.region-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.region-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderStates(btn.dataset.filter);
+    });
+  });
+
+  // ── RENDER SPOTLIGHT ──
+  function renderSpotlight() {
+    const colors = ['#FFF5E0','#F0FAE8','#F0F8FF','#FFF0F5','#F5F0FF','#FFFBF0'];
+    document.getElementById('spotlight-container').innerHTML = spotlightData.map((v, i) => `
+      <div class="spotlight-card fade-in">
+        <div class="sc-header" style="background:${colors[i % colors.length]}">
+          <span class="sc-emoji">${v.emoji}</span>
+          <div class="sc-name">${v.name}</div>
+          <div class="sc-alias">${v.alias}</div>
+          <div class="sc-origin">📍 ${v.origin}</div>
+        </div>
+        <div class="sc-body">
+          <p class="sc-desc">${v.desc}</p>
+          <div class="sc-meta">
+            <span class="meta-chip chip-season">🗓 ${v.season}</span>
+            <span class="meta-chip chip-taste">👅 ${v.taste}</span>
+            ${v.gi ? '<span class="meta-chip chip-gi">🏷️ GI Protected</span>' : ''}
+          </div>
+        </div>
+      </div>
+    `).join('');
+    observeFadeIns();
+  }
+
+  // ── RENDER WORLD ──
+  function renderWorld() {
+    document.getElementById('world-container').innerHTML = worldData.map(w => `
+      <div class="world-card">
+        <span class="wc-flag">${w.flag}</span>
+        <div class="wc-country">${w.country}</div>
+        <div class="wc-name">${w.name}</div>
+        <p class="wc-desc">${w.desc}</p>
+      </div>
+    `).join('');
+  }
+
+  // ── INTERSECTION OBSERVER ──
+  function observeFadeIns() {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in:not(.visible)').forEach(el => observer.observe(el));
+  }
+
+  // ── HEADER SCROLL ──
+  window.addEventListener('scroll', () => {
+    document.getElementById('site-header').classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // ── INIT ──
+  renderStates('all');
+  renderSpotlight();
+  renderWorld();
+  observeFadeIns();
+</script>
+</body>
+</html>
